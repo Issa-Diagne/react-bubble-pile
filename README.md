@@ -10,8 +10,6 @@ Good for a tech stack, a list of tags, a set of topics to pick from.
 npm install react-bubble-pile
 ```
 
-> Not on npm yet: the first release is on its way.
-
 ## Usage
 
 ```tsx
