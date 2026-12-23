@@ -1,0 +1,6 @@
+/* Optional starting look. :where() keeps the specificity at zero, so any class of yours wins. */
+:where([data-bubble-pile]) { height: 400px; }
+:where([data-bubble]) { border: 0; background: #1f2937; color: #fff; font: inherit; font-size: 13px; line-height: 1.2; }
+:where([data-bubble]:focus-visible) { outline: 3px solid #60a5fa; outline-offset: -5px; }
+:where([data-bubble]) { cursor: grab; }
+:where([data-bubble][data-held]) { cursor: grabbing; }

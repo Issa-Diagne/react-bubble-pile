@@ -1,0 +1,63 @@
+{
+  "name": "react-bubble-pile",
+  "version": "0.1.0",
+  "description": "Bubbles that fall, pile up, and can be caught and thrown. A React component with no physics library.",
+  "keywords": [
+    "react",
+    "component",
+    "physics",
+    "bubbles",
+    "animation",
+    "draggable",
+    "gravity"
+  ],
+  "license": "MIT",
+  "author": "Issa Diagne (https://issadiagne.dev)",
+  "homepage": "https://issa-diagne.github.io/react-bubble-pile/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Issa-Diagne/react-bubble-pile.git"
+  },
+  "bugs": "https://github.com/Issa-Diagne/react-bubble-pile/issues",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite demo",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && cp src/style.css dist/",
+    "build:demo": "vite build demo",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
